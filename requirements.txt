@@ -1,0 +1,5 @@
+azure-functions
+pyodbc
+pandas
+python-dotenv
+rapidfuzz

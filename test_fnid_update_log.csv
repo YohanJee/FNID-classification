@@ -1,0 +1,1005 @@
+MasterId,AI_category,Matched_FNID,Method,Score,Matched_Value,Matched_Column
+52,Flat Washers,,,,,
+61,Surface Mount Inductors,,,,,
+228,Logic Gate and Transceiver ICs,,,,,
+268,Dielectric Filters,,,,,
+473,Surface Mount Inductors,,,,,
+499,Flat Washers,,,,,
+531,Surface Mount Inductors,,,,,
+713,Surface Mount Inductors,,,,,
+721,Flat Washers,,,,,
+885,Thermal Interface Materials,,,,,
+889,Thermal Interface Materials,,,,,
+925,Flat Washers,,,,,
+949,Surface Mount Inductors,,,,,
+953,Surface Mount Inductors,,,,,
+960,Surface Mount Inductors,,,,,
+961,Surface Mount Inductors,,,,,
+1144,RF Shields,,,,,
+1179,D-Sub Dust Caps,,,,,
+1229,Crimp Contact Pins,,,,,
+1230,Pin Contacts,,,,,
+1237,Hose Clamps,,,,,
+1240,Inkjet Printer Cartridges,,,,,
+1242,Insertion/Extraction Tools,,,,,
+1282,Inkjet Cartridges,,,,,
+1386,Magnetizers/Demagnetizers,,,,,
+1461,Thermal Interface Materials,,,,,
+1472,Variable Reluctance Sensors,,,,,
+1490,Binary Counters,,,,,
+1492,Addressable Latches,,,,,
+1570,DIN Rail Enclosures,,,,,
+1619,Hose Clamps,,,,,
+1671,Microphone Holders,,,,,
+1679,"""Fluorescent and Incandescent Lighting Components""",,,,,
+1770,Hydraulic Valve Seal Kits,,,,,
+1812,Thermal Interface Materials,,,,,
+1820,Variable Reluctance Speed Sensors,,,,,
+1821,Explosion Proof Sensors,,,,,
+1852,Panel Locks,,,,,
+1858,RF Shields,,,,,
+1863,Totalizing Counters,,,,,
+1932,BNC Connectors,E3830,fuzzy:Name1,83.33333333333334,Connectors,Name1
+1943,Analog Panel Meters,E1510,freetext,340.0,,
+1947,Accessories for Racks & Cabinets,E23210,fuzzy:Name3,70.96774193548387,Sockets & Accessories > Joints,Name3
+1952,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+1955,PCB Connectors,E4850,fuzzy:Name3,92.85714285714286,PLC Connectors,Name3
+1958,Connector Contacts,E4190,fuzzy:Name2,100.0,Connector Contacts,Name2
+1959,Enclosures,E12550,freetext,289.0,,
+1960,Enclosures,E12550,freetext,289.0,,
+1962,Industrial Valves,,,,,
+1963,Accessory Clips,E10160,fuzzy:Name3,76.92307692307692,Accessories,Name3
+1968,Analog Panel Meters,E1510,freetext,340.0,,
+1969,Actuators,E3200,fuzzy:Name3,84.21052631578947,Activators,Name3
+1971,Inkjet Printer Cartridges,,,,,
+1972,Analog Panel Meters,E1510,freetext,340.0,,
+1973,Lug Terminals,E4400,fuzzy:Name3,100.0,Lug Terminals,Name3
+1974,Snap Action Switches,E17560,fuzzy:Name3,76.92307692307692,Microswitch Snap Action Switches,Name3
+1976,Thumbwheel Switches,E17930,fuzzy:Name3,100.0,Thumbwheel Switches,Name3
+1977,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+1979,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+1985,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+1986,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+1989,Angle Seat Valves,,,,,
+2003,NTC Thermistors,E3720,fuzzy:Name3,93.33333333333333,PTC Thermistors,Name3
+2004,Analog Panel Meters,E1510,freetext,340.0,,
+2005,Cable Clamps,E2660,fuzzy:Name3,85.71428571428572,Cable Clamp Kits,Name3
+2011,Wire Stripping Tools,E23410,fuzzy:Name3,76.92307692307692,Stripping Tools > Wire Strippers,Name3
+2016,Analog Panel Meters,E1510,freetext,340.0,,
+2020,Shrouded Headers,,,,,
+2022,Analog Panel Meters,E1510,freetext,340.0,,
+2025,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2026,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2027,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2028,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2029,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+2032,Hand Tools,E22960,freetext,165.0,,
+2033,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2035,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2036,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2037,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2038,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2039,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2040,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2041,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2043,Hi-Flex Cables,E2440,freetext,155.0,,
+2044,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2045,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2046,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2047,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2048,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2053,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2054,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2062,Connector Sockets,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+2063,Fuse Clips,E3630,freetext,254.0,,
+2069,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2072,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2073,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2074,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2080,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2081,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2082,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2083,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2084,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2085,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2086,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2087,Fuseholder Accessories,E3540,fuzzy:Name3,84.21052631578947,Fuse Accessories,Name3
+2092,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2093,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2096,Fuse Sockets,E4830,fuzzy:Name2,72.72727272727273,IC Sockets,Name2
+2097,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2098,Fuse Caps,E3630,freetext,151.0,,
+2099,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2100,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2101,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2102,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2103,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2104,Fuse Sockets,E4830,fuzzy:Name2,72.72727272727273,IC Sockets,Name2
+2105,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2106,Hydraulic Pumps,,,,,
+2108,Switches,E17450,fuzzy:Name2,100.0,Switches,Name2
+2110,Ceramic Fuses,E3630,freetext,162.0,,
+2111,Ceramic Fuses,E3630,freetext,162.0,,
+2115,Glass Fuses,E3630,freetext,151.0,,
+2117,Ceramic Fuses,E3630,freetext,162.0,,
+2119,Ceramic Fuses,E3630,freetext,162.0,,
+2120,Ceramic Fuses,E3630,freetext,162.0,,
+2121,Ceramic Fuses,E3630,freetext,162.0,,
+2122,Ceramic Fuses,E3630,freetext,162.0,,
+2123,Ceramic Fuses,E3630,freetext,162.0,,
+2124,Glass Fuses,E3630,freetext,151.0,,
+2125,Ceramic Fuses,E3630,freetext,162.0,,
+2128,Ceramic Fuses,E3630,freetext,162.0,,
+2131,Ceramic Fuses,E3630,freetext,162.0,,
+2132,Glass Fuses,E3630,freetext,151.0,,
+2134,Ceramic Fuses,E3630,freetext,162.0,,
+2136,Ceramic Fuses,E3630,freetext,162.0,,
+2137,Glass Fuses,E3630,freetext,151.0,,
+2140,Ceramic Fuses,E3630,freetext,162.0,,
+2141,Ceramic Fuses,E3630,freetext,162.0,,
+2145,Ceramic Fuses,E3630,freetext,162.0,,
+2146,Ceramic Fuses,E3630,freetext,162.0,,
+2147,Ceramic Fuses,E3630,freetext,162.0,,
+2148,Ceramic Fuses,E3630,freetext,162.0,,
+2149,Thermal Interface Materials,,,,,
+2150,Thermal Interface Pads,E5470,fuzzy:Name3,70.37037037037037,Terminal Block Interface Modules,Name3
+2151,Thermal Interface Materials,,,,,
+2152,Thermal Interface Materials,,,,,
+2155,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2156,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2157,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2158,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2160,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2164,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2166,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2167,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2171,Logic Gates,E14390,freetext,288.0,,
+2180,Logic Gates,E14390,freetext,288.0,,
+2182,Heat Shrink Tubes,E5740,fuzzy:Name2,74.07407407407408,Heat Sinks,Name2
+2191,Counter ICs,E14340,fuzzy:Name3,84.21052631578947,Counters,Name3
+2196,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+2197,Latches & Locks,E12680,freetext,177.0,,
+2200,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2201,"""Locking System Components""",,,,,
+2252,Tool Cases,E23500,fuzzy:Name3,100.0,Tool Cases,Name3
+2268,Circular Industrial Connectors,E4130,fuzzy:Name3,100.0,Circular Industrial Connectors,Name3
+2270,Circular Industrial Connectors,E4130,fuzzy:Name3,100.0,Circular Industrial Connectors,Name3
+2271,Ceramic Fuses,E3630,freetext,162.0,,
+2274,Ceramic Fuses,E3630,freetext,162.0,,
+2276,Ceramic Fuses,E3630,freetext,162.0,,
+2277,Ceramic Fuses,E3630,freetext,162.0,,
+2278,Ceramic Fuses,E3630,freetext,162.0,,
+2279,Ceramic Fuses,E3630,freetext,162.0,,
+2280,Ceramic Fuses,E3630,freetext,162.0,,
+2281,Ceramic Fuses,E3630,freetext,162.0,,
+2284,Ceramic Fuses,E3630,freetext,162.0,,
+2286,Ceramic Fuses,E3630,freetext,162.0,,
+2287,Ceramic Fuses,E3630,freetext,162.0,,
+2288,Ceramic Fuses,E3630,freetext,162.0,,
+2289,Ceramic Fuses,E3630,freetext,162.0,,
+2290,Ceramic Fuses,E3630,freetext,162.0,,
+2291,Ceramic Fuses,E3630,freetext,162.0,,
+2292,Thermistors,E12120,fuzzy:Name2,100.0,Thermistors,Name2
+2300,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+2301,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2307,Contact Pins,,,,,
+2308,Analog Panel Meters,E1510,freetext,340.0,,
+2314,Crimp Terminals,E4460,fuzzy:Name3,85.71428571428572,Ring Crimp Terminals,Name3
+2323,Wire-to-Board Connectors,E5490,freetext,187.0,,
+2326,Industrial Valves,,,,,
+2333,Switch Hardware Accessories,E17200,fuzzy:Name3,72.0,Site Safety Accessories,Name3
+2335,Fasteners,E2770,freetext,289.0,,
+2345,Analog Panel Meters,E1510,freetext,340.0,,
+2347,Lever Switches,E17460,fuzzy:Name3,77.41935483870968,Detector Switches,Name3
+2349,Analog Panel Meters,E1510,freetext,340.0,,
+2358,Cables & Wires,E2610,freetext,575.0,,
+2362,Power Cables,E2410,fuzzy:Name3,74.07407407407408,Computer Cables,Name3
+2373,Contact Pins,,,,,
+2376,Socket Contacts,E4830,fuzzy:FullName,72.22222222222221,Connectors IC Sockets   ,FullName
+2377,Analog Panel Meters,E1510,freetext,340.0,,
+2378,Extraction Tools,E22140,fuzzy:Name3,72.72727272727273,Extraction > Fuse,Name3
+2387,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+2389,Analog Panel Meters,E1510,freetext,340.0,,
+2397,"""Controlled Electrical Cables""",E2530,freetext,183.0,,
+2399,PLC Modules,E24650,fuzzy:Name2,76.19047619047619,RF Modules,Name2
+2400,Multicore Control Cables,E3130,fuzzy:Name2,76.92307692307692,Multicore Cable,Name2
+2403,Power & Control Cable,E16410,fuzzy:Name3,70.0,Cables & Connectors,Name3
+2406,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2407,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2408,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2409,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2410,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2411,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2412,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2414,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2415,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2416,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2417,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2419,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2420,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+2431,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2432,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2433,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2436,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2437,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2438,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2439,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2440,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2441,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2446,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2448,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2449,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2450,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2451,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2452,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2456,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2460,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2461,Fuse Caps,E3630,freetext,151.0,,
+2462,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2463,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2464,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2465,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2466,Fuse Caps & Accessories,E3540,fuzzy:Name2,85.1063829787234,Fuses & Fuse Accessories,Name2
+2467,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2468,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2469,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2470,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2475,Rotary Switches,E17670,fuzzy:Name3,80.0,Rocker Switches,Name3
+2477,Ceramic Fuses,E3630,freetext,162.0,,
+2478,Ceramic Fuses,E3630,freetext,162.0,,
+2480,Ceramic Fuses,E3630,freetext,162.0,,
+2481,Ceramic Fuses,E3630,freetext,162.0,,
+2482,Ceramic Fuses,E3630,freetext,162.0,,
+2483,Ceramic Fuses,E3630,freetext,162.0,,
+2484,Ceramic Fuses,E3630,freetext,162.0,,
+2485,Ceramic Fuses,E3630,freetext,162.0,,
+2486,Ceramic Fuses,E3630,freetext,162.0,,
+2487,Ceramic Fuses,E3630,freetext,162.0,,
+2488,Ceramic Fuses,E3630,freetext,162.0,,
+2489,Ceramic Fuses,E3630,freetext,162.0,,
+2490,Ceramic Fuses,E3630,freetext,162.0,,
+2491,Ceramic Fuses,E3630,freetext,162.0,,
+2492,Ceramic Fuses,E3630,freetext,162.0,,
+2498,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2500,Motion & Position Sensors,E14210,fuzzy:Name3,74.50980392156863,Inductive Position Sensors,Name3
+2504,Latch Registers,,,,,
+2505,Logic Flip-Flops,E14380,freetext,287.0,,
+2507,Priority Encoders,,,,,
+2508,Shift Registers,E14470,fuzzy:Name3,100.0,Shift Registers,Name3
+2510,Heat Shrink Tubes,E5740,fuzzy:Name2,74.07407407407408,Heat Sinks,Name2
+2515,Flip Flop,E14380,fuzzy:Name3,94.73684210526316,Flip Flops,Name3
+2516,Flip-Flop ICs,E14380,fuzzy:Name3,78.26086956521739,Flip Flops,Name3
+2517,Flip-Flops,E14380,fuzzy:Name3,90.0,Flip Flops,Name3
+2521,Hazardous Area Plugs and Sockets,,,,,
+2522,DC Motors,E1030,freetext,363.0,,
+2523,DC Motors,E1030,freetext,363.0,,
+2527,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2528,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2529,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2530,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2531,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+2532,Board Mount Pressure Sensors,E14260,fuzzy:Name3,72.72727272727273,Pressure Sensors,Name3
+2535,Industrial Pressure Sensors,E14260,fuzzy:Name3,74.4186046511628,Pressure Sensors,Name3
+2537,Hinges,,,,,
+2546,Heat Guns,E23950,freetext,448.0,,
+2559,RF Shields,,,,,
+2577,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+2587,Office Supplies,,,,,
+2589,Circular Industrial Connectors,E4130,fuzzy:Name3,100.0,Circular Industrial Connectors,Name3
+2590,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2591,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2592,Ceramic Fuses,E3630,freetext,162.0,,
+2593,Ceramic Fuses,E3630,freetext,162.0,,
+2598,Ceramic Fuses,E3630,freetext,162.0,,
+2599,Ceramic Fuses,E3630,freetext,162.0,,
+2602,Ceramic Fuses,E3630,freetext,162.0,,
+2603,Ceramic Fuses,E3630,freetext,162.0,,
+2604,Ceramic Fuses,E3630,freetext,162.0,,
+2605,Ceramic Fuses,E3630,freetext,162.0,,
+2606,Ceramic Fuses,E3630,freetext,162.0,,
+2607,Ceramic Fuses,E3630,freetext,162.0,,
+2608,Ceramic Fuses,E3630,freetext,162.0,,
+2610,Ceramic Fuses,E3630,freetext,162.0,,
+2611,Ceramic Fuses,E3630,freetext,162.0,,
+2612,Infrared Sensor Module,E15940,freetext,178.0,,
+2617,Fluorescent Lamps,,,,,
+2618,Ring Terminals,E4440,fuzzy:Name3,88.88888888888889,Pin Terminals,Name3
+2620,Carbide Inserts,,,,,
+2622,Hermetically Sealed Connectors,,,,,
+2631,Desoldering Tips,E21020,fuzzy:Name3,78.78787878787878,Desoldering Irons,Name3
+2632,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+2644,Soldering Consumables,,,,,
+2647,Rotary Switches,E17670,fuzzy:Name3,80.0,Rocker Switches,Name3
+2659,Test Probes,E20120,fuzzy:Name3,84.61538461538461,Test Tip Probes,Name3
+2664,Locking Mechanisms,,,,,
+2668,Switch Accessories,E16420,fuzzy:Name3,80.0,Other Accessories,Name3
+2671,Angle Valves,,,,,
+2673,Switches,E17450,fuzzy:Name2,100.0,Switches,Name2
+2674,Rocker Switch Boots,E17670,fuzzy:Name3,76.47058823529412,Rocker Switches,Name3
+2684,Industrial Cables,E4850,fuzzy:Name2,73.6842105263158,Industrial Connectors,Name2
+2700,Contacts,E4570,fuzzy:Name3,72.72727272727273,D Sub Contacts,Name3
+2701,Connector Contacts,E4190,fuzzy:Name2,100.0,Connector Contacts,Name2
+2703,Microphones,E370,freetext,449.0,,
+2710,Wire and Cable Markers,E2610,freetext,220.0,,
+2713,Connector Sockets,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+2719,Tools & Accessories,E21630,fuzzy:Name2,91.42857142857143,Tool Accessories,Name2
+2720,Wire-to-Wire Connectors,E4760,fuzzy:Name3,71.11111111111111,Fibre Optic Connectors,Name3
+2727,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2728,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2729,Multi-Conductor Cables,E3130,fuzzy:Name2,75.67567567567568,Multicore Cable,Name2
+2730,Control Cable,E2780,fuzzy:Name3,72.0,Cable Joints,Name3
+2731,Cables & Wires,E2610,freetext,575.0,,
+2735,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2736,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2737,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2738,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2739,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2740,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2741,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2742,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2744,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2745,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2746,Connector Kits,E4200,fuzzy:Name2,100.0,Connector Kits,Name2
+2747,"""Connector Kits""",E4200,fuzzy:Name2,93.33333333333333,Connector Kits,Name2
+2748,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2749,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2751,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+2752,Circular Connectors,E4120,fuzzy:Name3,84.44444444444444,Circular Connector Inserts,Name3
+2760,DIP Sockets,E4830,fuzzy:Name2,85.71428571428572,IC Sockets,Name2
+2761,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+2762,Insulated Tools,E20410,fuzzy:Name3,70.96774193548387,Kits > Insulated,Name3
+2765,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2766,Fuse Clips,E3630,freetext,254.0,,
+2771,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2772,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2773,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2774,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2776,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2778,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2779,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2780,Fuse Holders & Fuse Blocks,E3630,freetext,274.0,,
+2782,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2785,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2792,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2797,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+2802,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2803,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2804,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2805,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2806,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2807,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2810,Voltage Selector Switches,E17700,fuzzy:Name3,73.52941176470588,Rotary Switches > Voltage Selector Switches,Name3
+2811,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+2813,Ceramic Fuses,E3630,freetext,162.0,,
+2814,Ceramic Fuses,E3630,freetext,162.0,,
+2815,Ceramic Fuses,E3630,freetext,162.0,,
+2816,Ceramic Fuses,E3630,freetext,162.0,,
+2824,Ceramic Fuses,E3630,freetext,162.0,,
+2825,Ceramic Fuses,E3630,freetext,162.0,,
+2826,Glass Fuses,E3630,freetext,151.0,,
+2828,Ceramic Fuses,E3630,freetext,162.0,,
+2829,Ceramic Fuses,E3630,freetext,162.0,,
+2830,Ceramic Fuses,E3630,freetext,162.0,,
+2831,Ceramic Fuses,E3630,freetext,162.0,,
+2832,Ceramic Fuses,E3630,freetext,162.0,,
+2833,Ceramic Fuses,E3630,freetext,162.0,,
+2834,Ceramic Fuses,E3630,freetext,162.0,,
+2835,Ceramic Fuses,E3630,freetext,162.0,,
+2836,Ceramic Fuses,E3630,freetext,162.0,,
+2837,Glass Fuses,E3630,freetext,151.0,,
+2842,Ceramic Fuses,E3630,freetext,162.0,,
+2843,Ceramic Fuses,E3630,freetext,162.0,,
+2844,Ceramic Fuses,E3630,freetext,162.0,,
+2846,Ceramic Fuses,E3630,freetext,162.0,,
+2847,Ceramic Fuses,E3630,freetext,162.0,,
+2848,Ceramic Fuses,E3630,freetext,162.0,,
+2849,Ceramic Fuses,E3630,freetext,162.0,,
+2850,Ceramic Fuses,E3630,freetext,162.0,,
+2851,Ceramic Fuses,E3630,freetext,162.0,,
+2854,Ceramic Fuses,E3630,freetext,162.0,,
+2855,Ceramic Fuses,E3630,freetext,162.0,,
+2856,Ceramic Fuses,E3630,freetext,162.0,,
+2857,Ceramic Fuses,E3630,freetext,162.0,,
+2863,Ceramic Fuses,E3630,freetext,162.0,,
+2864,Ceramic Fuses,E3630,freetext,162.0,,
+2865,Ceramic Fuses,E3630,freetext,162.0,,
+2866,Ceramic Fuses,E3630,freetext,162.0,,
+2870,Ceramic Fuses,E3630,freetext,162.0,,
+2886,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+2887,LED Reflectors,,,,,
+2888,LED Reflectors,,,,,
+2889,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+2890,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+2891,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+2892,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+2893,Indicator Lights,E10980,fuzzy:Name3,75.0,Indicator Lenses,Name3
+2894,"""Fuse Blocks & Holders""",E3630,freetext,198.0,,
+2909,Heatsinks,E5740,fuzzy:Name2,84.21052631578947,Heat Sinks,Name2
+2911,Pin Receptacles,E4970,fuzzy:Name2,86.66666666666667,PCB Receptacles,Name2
+2912,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+2913,Headers & Wire Housings,,,,,
+2914,Headers and Wire-to-Board Connectors,E4990,fuzzy:FullName,72.41379310344827,Connectors Pin Headers   ,FullName
+2922,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+2923,Test Probes,E20120,fuzzy:Name3,84.61538461538461,Test Tip Probes,Name3
+2924,Test Connectors,E19620,fuzzy:Name3,88.23529411764706,Test Connector Kits,Name3
+2925,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+2926,Analog Panel Meters,E1510,freetext,340.0,,
+2929,Test Clips & Alligator Clips,E19940,fuzzy:Name3,79.24528301886792,Alligator Clip Test Leads,Name3
+2932,Momentary Switches,E17580,fuzzy:Name3,77.41935483870968,More Switches,Name3
+2933,Switches,E17450,fuzzy:Name2,100.0,Switches,Name2
+2934,Insulated Tools,E20410,fuzzy:Name3,70.96774193548387,Kits > Insulated,Name3
+2937,Hydraulic Valves,,,,,
+2938,Test Clips,E19590,fuzzy:Name3,86.95652173913044,IC Test Clips,Name3
+2939,Ceramic Fuses,E3630,freetext,162.0,,
+2940,Mounting Brackets,,,,,
+2942,Laser Power Supplies,E12340,fuzzy:Name3,87.8048780487805,Linear Power Supplies,Name3
+2944,Analog Panel Meters,E1510,freetext,340.0,,
+2946,Hydraulic Directional Control Valves,,,,,
+2963,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+2965,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+2974,Soldering Equipment,,,,,
+2976,Soldering Irons & Pencils,E21080,fuzzy:Name3,79.16666666666666,Plug In Soldering Irons,Name3
+2978,Power Supplies,E12160,fuzzy:Name2,100.0,Power Supplies,Name2
+2984,Fume Extraction Accessories,E21030,fuzzy:Name3,94.33962264150944,Fume Extractor Accessories,Name3
+2985,Fume Extraction Arms,E22140,fuzzy:Name3,81.08108108108108,Extraction > Fuse,Name3
+2990,Soldering Iron Accessories,E21180,fuzzy:Name3,100.0,Soldering Iron Accessories,Name3
+2997,Soldering Iron Tips,E21210,fuzzy:Name3,79.16666666666666,Soldering Iron Tips & Nozzles,Name3
+3011,Hot Air Nozzles,,,,,
+3012,Soldering Nozzles,E21210,fuzzy:Name3,73.91304347826086,Soldering Iron Tips & Nozzles,Name3
+3016,Fume Extraction Filters,E21040,fuzzy:Name3,78.94736842105263,Fume Extractors,Name3
+3017,Fume Extractor Accessories,E21030,fuzzy:Name3,100.0,Fume Extractor Accessories,Name3
+3020,Analog Panel Meters,E1510,freetext,340.0,,
+3022,Development Tools Software,,,,,
+3023,Card Edge Connectors,E4060,fuzzy:Name2,100.0,Card Edge Connectors,Name2
+3026,Fasteners & Hardware,E5650,fuzzy:Name3,75.0,Fan Hardware,Name3
+3029,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3031,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3032,FFC / FPC Connectors,E4730,fuzzy:Name2,86.95652173913044,FFC / FPC Board Connectors,Name2
+3034,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3039,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3043,LED Mounting Accessories,E19770,fuzzy:Name3,90.9090909090909,Mounting Accessories,Name3
+3046,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+3047,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+3050,Shielded Cables,E3040,freetext,215.0,,
+3052,Connector Receptacles,E4970,fuzzy:FullName,89.36170212765957,Connectors PCB Receptacles   ,FullName
+3053,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+3054,EMI Gaskets & Grounding Pads,,,,,
+3055,Connector Receptacles,E4970,fuzzy:FullName,89.36170212765957,Connectors PCB Receptacles   ,FullName
+3060,Enclosures,E12550,freetext,289.0,,
+3061,Enclosures,E12550,freetext,289.0,,
+3074,EMI Gaskets,,,,,
+3075,EMI Gaskets,,,,,
+3077,Socket Housings,E5020,freetext,210.0,,
+3078,Enclosure Cases,E12550,freetext,289.0,,
+3083,Panel Mount LED Indicators,E11020,fuzzy:Name2,78.26086956521739,PCB Mount Indicators,Name2
+3084,Panel Mount Indicators,E11020,fuzzy:Name2,85.71428571428572,PCB Mount Indicators,Name2
+3085,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3089,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3091,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3094,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3096,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3097,Board-to-Board & Mezzanine Connectors,E4900,fuzzy:Name2,73.84615384615385,Mezzanine / Array Connectors,Name2
+3102,Test Connectors,E19620,fuzzy:Name3,88.23529411764706,Test Connector Kits,Name3
+3103,Panel Mount Indicators,E11020,fuzzy:Name2,85.71428571428572,PCB Mount Indicators,Name2
+3104,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3105,Headers & Wire Housings,,,,,
+3107,Headers and Wire Housings,,,,,
+3113,Remote Control Receivers,,,,,
+3115,Solenoid Valve Connectors,E5320,fuzzy:Name3,71.42857142857143,Sensor Connectors,Name3
+3116,Solenoid Valve Connectors,E5320,fuzzy:Name3,71.42857142857143,Sensor Connectors,Name3
+3119,Headers & Wire Housings,,,,,
+3123,Board-to-Board & Mezzanine Connectors,E4900,fuzzy:Name2,73.84615384615385,Mezzanine / Array Connectors,Name2
+3133,EMI Shielding Gaskets,E11620,fuzzy:Name3,73.46938775510203,Shielding Gaskets & Material,Name3
+3136,PCB Receptacle Pins,E4970,fuzzy:Name2,82.35294117647058,PCB Receptacles,Name2
+3140,Residual Current Devices (RCDs),,,,,
+3141,Solar Fuses,E3630,freetext,151.0,,
+3148,Battery Holders,E2310,fuzzy:Name2,100.0,Battery Holders,Name2
+3150,Battery Connectors,E2290,fuzzy:Name2,82.35294117647058,Battery Contacts,Name2
+3153,Board-to-Board Connectors,E16370,freetext,250.0,,
+3154,Board-to-Board Connectors,E16370,freetext,250.0,,
+3155,Board-to-Board Connectors,E16370,freetext,250.0,,
+3158,SIM Card Connectors,E4060,fuzzy:Name2,82.05128205128204,Card Edge Connectors,Name2
+3159,IDC Connectors,E4840,fuzzy:Name2,100.0,IDC Connectors,Name2
+3162,IDC Connectors,E4840,fuzzy:Name2,100.0,IDC Connectors,Name2
+3165,Terminal Blocks,E5400,fuzzy:Name3,83.33333333333334,Fused Terminal Blocks,Name3
+3171,Analog Panel Meters,E1510,freetext,340.0,,
+3172,EMI Gaskets,,,,,
+3175,EMI Gaskets,,,,,
+3176,Power Entry Module Accessories,E18740,fuzzy:Name3,73.07692307692308,Controller Accessories,Name3
+3177,Ceramic Fuses,E3630,freetext,162.0,,
+3178,Ceramic Fuses,E3630,freetext,162.0,,
+3179,Ceramic Fuses,E3630,freetext,162.0,,
+3180,Ceramic Fuses,E3630,freetext,162.0,,
+3181,Ceramic Fuses,E3630,freetext,162.0,,
+3184,Glass Fuses,E3630,freetext,151.0,,
+3187,Ceramic Fuses,E3630,freetext,162.0,,
+3189,Ceramic Fuses,E3630,freetext,162.0,,
+3190,Ceramic Fuses,E3630,freetext,162.0,,
+3191,Ceramic Fuses,E3630,freetext,162.0,,
+3192,Ceramic Fuses,E3630,freetext,162.0,,
+3193,Ceramic Fuses,E3630,freetext,162.0,,
+3194,Ceramic Fuses,E3630,freetext,162.0,,
+3195,Ceramic Fuses,E3630,freetext,162.0,,
+3196,Ceramic Fuses,E3630,freetext,162.0,,
+3197,Ceramic Fuses,E3630,freetext,162.0,,
+3198,Ceramic Fuses,E3630,freetext,162.0,,
+3199,Ceramic Fuses,E3630,freetext,162.0,,
+3200,Ceramic Fuses,E3630,freetext,162.0,,
+3201,Ceramic Fuses,E3630,freetext,162.0,,
+3202,Ceramic Fuses,E3630,freetext,162.0,,
+3203,Ceramic Fuses,E3630,freetext,162.0,,
+3204,Ceramic Fuses,E3630,freetext,162.0,,
+3205,Ceramic Fuses,E3630,freetext,162.0,,
+3206,Ceramic Fuses,E3630,freetext,162.0,,
+3207,Ceramic Fuses,E3630,freetext,162.0,,
+3208,Ceramic Fuses,E3630,freetext,162.0,,
+3209,Ceramic Fuses,E3630,freetext,162.0,,
+3210,Ceramic Fuses,E3630,freetext,162.0,,
+3211,Ceramic Fuses,E3630,freetext,162.0,,
+3212,Ceramic Fuses,E3630,freetext,162.0,,
+3213,Ceramic Fuses,E3630,freetext,162.0,,
+3214,Ceramic Fuses,E3630,freetext,162.0,,
+3215,Ceramic Fuses,E3630,freetext,162.0,,
+3216,Ceramic Fuses,E3630,freetext,162.0,,
+3217,Ceramic Fuses,E3630,freetext,162.0,,
+3218,Ceramic Fuses,E3630,freetext,162.0,,
+3219,Ceramic Fuses,E3630,freetext,162.0,,
+3220,Ceramic Fuses,E3630,freetext,162.0,,
+3221,Ceramic Fuses,E3630,freetext,162.0,,
+3222,Ceramic Fuses,E3630,freetext,162.0,,
+3223,Ceramic Fuses,E3630,freetext,162.0,,
+3226,Ceramic Fuses,E3630,freetext,162.0,,
+3228,Glass Cartridge Fuses,E3590,fuzzy:Name3,81.81818181818181,Fuses > Cartridge Fuses,Name3
+3229,Ceramic Fuses,E3630,freetext,162.0,,
+3230,Ceramic Fuses,E3630,freetext,162.0,,
+3231,Ceramic Fuses,E3630,freetext,162.0,,
+3232,Ceramic Fuses,E3630,freetext,162.0,,
+3233,Ceramic Fuses,E3630,freetext,162.0,,
+3235,Ceramic Fuses,E3630,freetext,162.0,,
+3236,Ceramic Fuses,E3630,freetext,162.0,,
+3237,Ceramic Fuses,E3630,freetext,162.0,,
+3238,Ceramic Fuses,E3630,freetext,162.0,,
+3239,Ceramic Fuses,E3630,freetext,162.0,,
+3240,Ceramic Fuses,E3630,freetext,162.0,,
+3241,Ceramic Fuses,E3630,freetext,162.0,,
+3242,Ceramic Fuses,E3630,freetext,162.0,,
+3243,Ceramic Fuses,E3630,freetext,162.0,,
+3246,Ceramic Fuses,E3630,freetext,162.0,,
+3247,Ceramic Fuses,E3630,freetext,162.0,,
+3250,Ceramic Fuses,E3630,freetext,162.0,,
+3251,Ceramic Fuses,E3630,freetext,162.0,,
+3252,Ceramic Fuses,E3630,freetext,162.0,,
+3253,Ceramic Fuses,E3630,freetext,162.0,,
+3254,Ceramic Fuses,E3630,freetext,162.0,,
+3256,Ceramic Fuses,E3630,freetext,162.0,,
+3257,Ceramic Fuses,E3630,freetext,162.0,,
+3258,Ceramic Fuses,E3630,freetext,162.0,,
+3259,Ceramic Fuses,E3630,freetext,162.0,,
+3273,Hydraulic Flow Control Valves,E1830,fuzzy:Name3,76.66666666666666,Pneumatic Valves - Flow Control,Name3
+3275,LED Accessories,E10160,fuzzy:Name3,84.61538461538461,Accessories,Name3
+3276,LED Accessories,E10160,fuzzy:Name3,84.61538461538461,Accessories,Name3
+3277,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3278,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+3279,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3280,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3281,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+3298,Headers & Wire Housings,,,,,
+3306,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3307,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+3308,Ribbon Cable Connectors,E16410,fuzzy:Name3,76.19047619047619,Cables & Connectors,Name3
+3309,Test Connectors,E19620,fuzzy:Name3,88.23529411764706,Test Connector Kits,Name3
+3310,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+3313,Banana Jacks,E19570,fuzzy:Name3,75.0,Banana Plugs & Jacks,Name3
+3314,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+3315,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+3316,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+3317,Pushbutton** Switches,E17650,fuzzy:Name3,95.0,Pushbutton Switches,Name3
+3320,O-Rings,,,,,
+3326,Panel Indicators,E11010,fuzzy:Name3,77.41935483870968,Neon Indicators,Name3
+3327,Panel Indicators,E11010,fuzzy:Name3,77.41935483870968,Neon Indicators,Name3
+3328,Test Probes,E20120,fuzzy:Name3,84.61538461538461,Test Tip Probes,Name3
+3329,Test Clips & Probes,E19560,fuzzy:Name2,71.11111111111111,Test Connectors & IC Clips,Name2
+3331,Banana Connectors,E4050,fuzzy:Name2,81.08108108108108,Backplane Connectors,Name2
+3333,Analog Panel Meters,E1510,freetext,340.0,,
+3338,Hydraulic Directional Control Valves,,,,,
+3355,Desoldering Tips,E21020,fuzzy:Name3,78.78787878787878,Desoldering Irons,Name3
+3372,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+3376,Analog Panel Meters,E1510,freetext,340.0,,
+3379,Insulated Nut Drivers,,,,,
+3391,Hand Tools,E22960,freetext,165.0,,
+3392,Fume Extraction Systems,E22140,fuzzy:Name3,75.0,Extraction > Fuse,Name3
+3393,Fume Extraction Systems,E22140,fuzzy:Name3,75.0,Extraction > Fuse,Name3
+3395,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3397,Clamp Meters,E19180,fuzzy:Name3,100.0,Clamp Meters,Name3
+3411,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3412,Soldering Iron Tips,E21210,fuzzy:Name3,79.16666666666666,Soldering Iron Tips & Nozzles,Name3
+3413,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3417,Soldering Irons,E21050,fuzzy:Name3,88.23529411764706,Gas Soldering Irons,Name3
+3420,Pushbutton Switch Caps,E17650,fuzzy:Name3,82.92682926829268,Pushbutton Switches,Name3
+3421,Pressure Sensors,E14260,fuzzy:Name3,100.0,Pressure Sensors,Name3
+3424,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+3427,Desoldering Equipment,,,,,
+3452,FPC/FFC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3453,ZIF Connectors,E5230,fuzzy:Name3,88.88888888888889,RF Connectors,Name3
+3454,FPC/FFC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3455,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3456,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3457,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3460,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3465,PCB Headers,E4990,fuzzy:Name2,81.81818181818181,Pin Headers,Name2
+3467,O-Rings,,,,,
+3468,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+3469,EMI Gaskets,,,,,
+3470,EMI Gaskets,,,,,
+3471,Connector Receptacle Contacts,E4970,fuzzy:FullName,80.0,Connectors PCB Receptacles   ,FullName
+3472,Board Mount Receptacles,,,,,
+3473,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+3483,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+3484,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+3489,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3493,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3495,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3498,Toroidal Transformers,E24480,fuzzy:Name2,90.0,Transformer Toroids,Name2
+3499,Toroidal Transformers,E24480,fuzzy:Name2,90.0,Transformer Toroids,Name2
+3503,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3513,IDC Connectors,E4840,fuzzy:Name2,100.0,IDC Connectors,Name2
+3519,Ceramic Fuses,E3630,freetext,162.0,,
+3520,Ceramic Fuses,E3630,freetext,162.0,,
+3521,Ceramic Fuses,E3630,freetext,162.0,,
+3522,Ceramic Fuses,E3630,freetext,162.0,,
+3523,Ceramic Fuses,E3630,freetext,162.0,,
+3524,Ceramic Fuses,E3630,freetext,162.0,,
+3525,Ceramic Fuses,E3630,freetext,162.0,,
+3526,Ceramic Fuses,E3630,freetext,162.0,,
+3527,Ceramic Fuses,E3630,freetext,162.0,,
+3528,Ceramic Fuses,E3630,freetext,162.0,,
+3529,Ceramic Fuses,E3630,freetext,162.0,,
+3530,Ceramic Fuses,E3630,freetext,162.0,,
+3531,Ceramic Fuses,E3630,freetext,162.0,,
+3532,Ceramic Fuses,E3630,freetext,162.0,,
+3533,Ceramic Fuses,E3630,freetext,162.0,,
+3534,Ceramic Fuses,E3630,freetext,162.0,,
+3535,Ceramic Fuses,E3630,freetext,162.0,,
+3536,Ceramic Fuses,E3630,freetext,162.0,,
+3537,Ceramic Fuses,E3630,freetext,162.0,,
+3538,Ceramic Fuses,E3630,freetext,162.0,,
+3539,Ceramic Fuses,E3630,freetext,162.0,,
+3540,Ceramic Fuses,E3630,freetext,162.0,,
+3541,Ceramic Fuses,E3630,freetext,162.0,,
+3542,Ceramic Fuses,E3630,freetext,162.0,,
+3543,Ceramic Fuses,E3630,freetext,162.0,,
+3544,Ceramic Fuses,E3630,freetext,162.0,,
+3545,Ceramic Fuses,E3630,freetext,162.0,,
+3548,Ceramic Fuses,E3630,freetext,162.0,,
+3549,Ceramic Fuses,E3630,freetext,162.0,,
+3550,Ceramic Fuses,E3630,freetext,162.0,,
+3551,Ceramic Fuses,E3630,freetext,162.0,,
+3552,Ceramic Fuses,E3630,freetext,162.0,,
+3553,Ceramic Fuses,E3630,freetext,162.0,,
+3554,Ceramic Fuses,E3630,freetext,162.0,,
+3555,Ceramic Fuses,E3630,freetext,162.0,,
+3556,Ceramic Fuses,E3630,freetext,162.0,,
+3557,Ceramic Fuses,E3630,freetext,162.0,,
+3558,Ceramic Fuses,E3630,freetext,162.0,,
+3559,Ceramic Fuses,E3630,freetext,162.0,,
+3560,Ceramic Fuses,E3630,freetext,162.0,,
+3563,Ceramic Fuses,E3630,freetext,162.0,,
+3564,Ceramic Fuses,E3630,freetext,162.0,,
+3565,Ceramic Fuses,E3630,freetext,162.0,,
+3566,Ceramic Fuses,E3630,freetext,162.0,,
+3568,Ceramic Fuses,E3630,freetext,162.0,,
+3577,Ceramic Fuses,E3630,freetext,162.0,,
+3578,Ceramic Fuses,E3630,freetext,162.0,,
+3579,Ceramic Fuses,E3630,freetext,162.0,,
+3580,Ceramic Fuses,E3630,freetext,162.0,,
+3583,Ceramic Fuses,E3630,freetext,162.0,,
+3584,Ceramic Fuses,E3630,freetext,162.0,,
+3585,Ceramic Fuses,E3630,freetext,162.0,,
+3589,Control Cables,E2410,fuzzy:Name3,75.86206896551724,Computer Cables,Name3
+3597,LED Reflectors,,,,,
+3598,LED Accessories,E10160,fuzzy:Name3,84.61538461538461,Accessories,Name3
+3599,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+3600,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3601,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3602,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+3603,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+3604,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+3619,Connector Receptacles,E4970,fuzzy:FullName,89.36170212765957,Connectors PCB Receptacles   ,FullName
+3621,Connectors,E3830,fuzzy:Name1,100.0,Connectors,Name1
+3622,Board-Level Connectors,,,,,
+3623,Headers & Wire Housings,,,,,
+3624,Connector Headers,E4990,fuzzy:FullName,87.17948717948718,Connectors Pin Headers   ,FullName
+3632,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+3633,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+3640,Panel Mount Indicator Lamps,E11020,fuzzy:Name2,76.59574468085107,PCB Mount Indicators,Name2
+3641,Panel Mount Indicator Lamps,E11020,fuzzy:Name2,76.59574468085107,PCB Mount Indicators,Name2
+3654,Hand Tools,E22960,freetext,165.0,,
+3659,Adjustment Tools,E21650,fuzzy:Name3,70.96774193548387,Alignment Tools,Name3
+3662,Soldering Tip Assemblies,E21210,freetext,165.0,,
+3672,Steam Traps,,,,,
+3673,Soldering Iron Holders,E21050,fuzzy:Name3,78.04878048780488,Gas Soldering Irons,Name3
+3679,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3689,Soldering Stations,E21250,fuzzy:Name3,100.0,Soldering Stations,Name3
+3695,Fume Extractors,E21040,fuzzy:Name3,100.0,Fume Extractors,Name3
+3698,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3708,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+3715,Analog Panel Meters,E1510,freetext,340.0,,
+3716,Soldering Heater Elements,E21190,fuzzy:Name3,85.71428571428572,Soldering Iron Heating Elements,Name3
+3717,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+3723,Laser Mounts,E10720,fuzzy:Name2,76.92307692307692,Laser Products,Name2
+3725,Soldering Accessories,E20980,fuzzy:Name3,90.9090909090909,Desoldering Accessories,Name3
+3740,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3742,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3747,FPC/FFC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3748,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3750,Mounting Adapters,E4950,fuzzy:Name3,72.72727272727273,Modular Adapters,Name3
+3752,LED Spacers,E10760,fuzzy:Name3,100.0,LED Spacers,Name3
+3753,LED Mounting Hardware,,,,,
+3754,LED Lighting,E10830,freetext,157.0,,
+3756,PCB Connectors,E4850,fuzzy:Name3,92.85714285714286,PLC Connectors,Name3
+3757,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+3763,EMI Gaskets,,,,,
+3764,Receptacle Connectors,E4970,fuzzy:FullName,89.36170212765957,Connectors PCB Receptacles   ,FullName
+3765,Cleaning Agents,,,,,
+3766,Keyboard Cleaners,,,,,
+3768,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3769,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3770,Enclosures,E12550,freetext,289.0,,
+3780,EMI Shielding Gaskets,E11620,fuzzy:Name3,73.46938775510203,Shielding Gaskets & Material,Name3
+3781,EMI Gaskets,,,,,
+3782,EMI Gaskets,,,,,
+3783,Crimp Contacts,,,,,
+3784,Storage Boxes & Cases,,,,,
+3786,Panel Mount Indicators,E11020,fuzzy:Name2,85.71428571428572,PCB Mount Indicators,Name2
+3787,Rack and Panel Connectors,E4960,fuzzy:FullName,79.16666666666666,Connectors Patch Panels   ,FullName
+3789,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3791,Rack and Panel Connectors,E4960,fuzzy:FullName,79.16666666666666,Connectors Patch Panels   ,FullName
+3793,Rack and Panel Connectors,E4960,fuzzy:FullName,79.16666666666666,Connectors Patch Panels   ,FullName
+3795,Cable Clamps,E2660,fuzzy:Name3,85.71428571428572,Cable Clamp Kits,Name3
+3796,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3800,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+3802,O-Rings,,,,,
+3817,Cable Connectors,E16410,fuzzy:Name3,91.42857142857143,Cables & Connectors,Name3
+3819,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+3820,Cable Connectors,E16410,fuzzy:Name3,91.42857142857143,Cables & Connectors,Name3
+3824,PCB Receptacle Connectors,E4970,fuzzy:FullName,98.0392156862745,Connectors PCB Receptacles   ,FullName
+3831,EMI Shielding Gaskets,E11620,fuzzy:Name3,73.46938775510203,Shielding Gaskets & Material,Name3
+3835,Corded & Cordless Telephones,,,,,
+3836,Socket Contacts,E4830,fuzzy:FullName,72.22222222222221,Connectors IC Sockets   ,FullName
+3837,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+3841,Residual Current Device (RCD),,,,,
+3846,Power Cords,E5680,fuzzy:Name3,84.61538461538461,Fan Power Cords,Name3
+3849,Headers & Wire Housings,,,,,
+3863,Glass Fuses,E3630,freetext,151.0,,
+3864,Ceramic Fuses,E3630,freetext,162.0,,
+3865,Ceramic Fuses,E3630,freetext,162.0,,
+3866,Ceramic Fuses,E3630,freetext,162.0,,
+3867,Ceramic Fuses,E3630,freetext,162.0,,
+3868,Ceramic Fuses,E3630,freetext,162.0,,
+3869,Ceramic Fuses,E3630,freetext,162.0,,
+3870,Ceramic Fuses,E3630,freetext,162.0,,
+3871,Cartridge Fuses,E3590,fuzzy:Name3,78.94736842105263,Fuses > Cartridge Fuses,Name3
+3872,Ceramic Fuses,E3630,freetext,162.0,,
+3873,Ceramic Fuses,E3630,freetext,162.0,,
+3874,Ceramic Fuses,E3630,freetext,162.0,,
+3875,Ceramic Fuses,E3630,freetext,162.0,,
+3876,Ceramic Fuses,E3630,freetext,162.0,,
+3877,Ceramic Fuses,E3630,freetext,162.0,,
+3878,Ceramic Fuses,E3630,freetext,162.0,,
+3879,Ceramic Fuses,E3630,freetext,162.0,,
+3880,Ceramic Fuses,E3630,freetext,162.0,,
+3881,Ceramic Fuses,E3630,freetext,162.0,,
+3882,Ceramic Fuses,E3630,freetext,162.0,,
+3883,Through Hole Fuses,,,,,
+3884,Ceramic Fuses,E3630,freetext,162.0,,
+3885,Ceramic Fuses,E3630,freetext,162.0,,
+3886,Ceramic Fuses,E3630,freetext,162.0,,
+3887,Ceramic Fuses,E3630,freetext,162.0,,
+3888,Ceramic Fuses,E3630,freetext,162.0,,
+3889,Ceramic Fuses,E3630,freetext,162.0,,
+3890,Ceramic Fuses,E3630,freetext,162.0,,
+3891,Ceramic Fuses,E3630,freetext,162.0,,
+3892,Ceramic Fuses,E3630,freetext,162.0,,
+3893,Ceramic Fuses,E3630,freetext,162.0,,
+3894,Ceramic Fuses,E3630,freetext,162.0,,
+3896,Ceramic Fuses,E3630,freetext,162.0,,
+3897,Ceramic Fuses,E3630,freetext,162.0,,
+3898,Ceramic Fuses,E3630,freetext,162.0,,
+3900,Ceramic Fuses,E3630,freetext,162.0,,
+3903,Ceramic Fuses,E3630,freetext,162.0,,
+3904,Ceramic Fuses,E3630,freetext,162.0,,
+3905,Ceramic Fuses,E3630,freetext,162.0,,
+3906,Ceramic Fuses,E3630,freetext,162.0,,
+3914,Ceramic Fuses,E3630,freetext,162.0,,
+3922,Ceramic Fuses,E3630,freetext,162.0,,
+3923,Ceramic Fuses,E3630,freetext,162.0,,
+3924,Ceramic Fuses,E3630,freetext,162.0,,
+3925,Ceramic Fuses,E3630,freetext,162.0,,
+3929,Ceramic Fuses,E3630,freetext,162.0,,
+3930,Ceramic Fuses,E3630,freetext,162.0,,
+3931,Ceramic Fuses,E3630,freetext,162.0,,
+3933,Ceramic Fuses,E3630,freetext,162.0,,
+3948,Indicator LEDs,E10980,fuzzy:Name3,80.0,Indicator Lenses,Name3
+3949,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+3950,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3951,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3952,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+3953,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3954,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3955,LED Holders,E10750,fuzzy:Name3,73.33333333333334,LED Holders & Clips,Name3
+3956,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+3957,Panel Mount Indicator Lights,E11020,fuzzy:Name2,75.0,PCB Mount Indicators,Name2
+3959,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+3960,Fuse Holders,E3560,fuzzy:Name3,100.0,Fuse Holders,Name3
+3984,Heat Shrink Tubing,E2960,freetext,359.0,,
+3986,Crimp Terminals,E4460,fuzzy:Name3,85.71428571428572,Ring Crimp Terminals,Name3
+3988,Connector Receptacles,E4970,fuzzy:FullName,89.36170212765957,Connectors PCB Receptacles   ,FullName
+3989,PCB Pins & Receptacles,E4970,fuzzy:Name2,81.08108108108108,PCB Receptacles,Name2
+3999,FFC Connectors,E5230,fuzzy:Name3,88.88888888888889,RF Connectors,Name3
+4000,Gold-Plated D-Sub Connectors,,,,,
+4001,D-Sub Connectors,E4560,fuzzy:Name3,93.75,D Sub Connectors,Name3
+4002,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+4003,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+4004,Test Probes,E20120,fuzzy:Name3,84.61538461538461,Test Tip Probes,Name3
+4005,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+4006,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+4008,AC Power Entry Modules,E18010,fuzzy:Name3,78.94736842105263,DC Power Modules,Name3
+4009,Appliance Power Entry Modules,E13270,fuzzy:Name2,70.37037037037037,Intelligent Power Modules,Name2
+4011,Momentary Pushbutton Switches,E17540,fuzzy:Name3,80.70175438596492,Keyboard Pushbutton Switches,Name3
+4012,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+4013,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+4014,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+4016,Illuminated Pushbutton Switches,E17650,fuzzy:Name3,76.0,Pushbutton Switches,Name3
+4024,Test Leads & Probe Assemblies,E20070,fuzzy:Name3,74.50980392156863,Test Lead / Probe Kits,Name3
+4025,Panel Mount Indicators,E11020,fuzzy:Name2,85.71428571428572,PCB Mount Indicators,Name2
+4027,Hydraulic Valves,,,,,
+4043,Analog Panel Meters,E1510,freetext,340.0,,
+4047,Solenoid Manifolds,E1840,fuzzy:Name3,75.0,Solenoid Coils,Name3
+4058,Switches,E17450,fuzzy:Name2,100.0,Switches,Name2
+4078,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+4080,Insulated Nutdrivers,,,,,
+4084,Cable and Network Testers,,,,,
+4087,Desoldering Equipment,,,,,
+4088,Fume Extractors,E21040,fuzzy:Name3,100.0,Fume Extractors,Name3
+4090,Analog Panel Meters,E1510,freetext,340.0,,
+4092,Soldering Iron Tips,E21210,fuzzy:Name3,79.16666666666666,Soldering Iron Tips & Nozzles,Name3
+4097,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+4109,Hydraulic Solenoid Valves,E1850,fuzzy:Name3,75.0,Solenoid Valves,Name3
+4110,Soldering Irons,E21050,fuzzy:Name3,88.23529411764706,Gas Soldering Irons,Name3
+4111,O-Rings,,,,,
+4112,Soldering Irons,E21050,fuzzy:Name3,88.23529411764706,Gas Soldering Irons,Name3
+4113,Hydraulic Pressure Control Valves,,,,,
+4115,Pushbutton Switch Caps,E17650,fuzzy:Name3,82.92682926829268,Pushbutton Switches,Name3
+4125,Card Edge Connectors,E4060,fuzzy:Name2,100.0,Card Edge Connectors,Name2
+4135,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+4136,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+4139,LED Mounting Hardware,,,,,
+4140,LED Mounting Hardware,,,,,
+4141,LED Mounting Hardware,,,,,
+4143,RF Transmitters,E13410,fuzzy:Name3,82.75862068965517,RF Transistors,Name3
+4145,RF Modules,E24650,fuzzy:Name2,100.0,RF Modules,Name2
+4146,Analog Panel Meters,E1510,freetext,340.0,,
+4155,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4156,Varistors,E3820,fuzzy:Name3,81.81818181818181,TVS Varistors,Name3
+4163,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+4164,Socket Connectors,E4830,fuzzy:FullName,89.47368421052632,Connectors IC Sockets   ,FullName
+4167,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4173,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4175,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4177,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4183,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4184,Rack & Panel Connectors,E4960,fuzzy:FullName,82.6086956521739,Connectors Patch Panels   ,FullName
+4188,Test Leads,E20090,fuzzy:Name3,100.0,Test Leads,Name3
+4202,Ceramic Fuses,E3630,freetext,162.0,,
+4204,Ceramic Fuses,E3630,freetext,162.0,,
+4207,Glass Tube Fuses,,,,,
+4208,Ceramic Fuses,E3630,freetext,162.0,,
+4209,Ceramic Fuses,E3630,freetext,162.0,,
+4210,Ceramic Fuses,E3630,freetext,162.0,,
+4211,Ceramic Fuses,E3630,freetext,162.0,,
+4212,Ceramic Fuses,E3630,freetext,162.0,,
+4213,Ceramic Fuses,E3630,freetext,162.0,,
+4214,Ceramic Fuses,E3630,freetext,162.0,,
+4215,Ceramic Fuses,E3630,freetext,162.0,,
+4216,Ceramic Fuses,E3630,freetext,162.0,,
+4217,Ceramic Fuses,E3630,freetext,162.0,,
+4218,Ceramic Fuses,E3630,freetext,162.0,,
+4219,Ceramic Fuses,E3630,freetext,162.0,,
+4220,Ceramic Fuses,E3630,freetext,162.0,,
+4221,Ceramic Fuses,E3630,freetext,162.0,,
+4222,Ceramic Fuses,E3630,freetext,162.0,,
+4223,Ceramic Fuses,E3630,freetext,162.0,,
+4224,Ceramic Fuses,E3630,freetext,162.0,,
+4225,Ceramic Fuses,E3630,freetext,162.0,,
+4226,Ceramic Fuses,E3630,freetext,162.0,,
+4227,Ceramic Fuses,E3630,freetext,162.0,,
+4228,Ceramic Fuses,E3630,freetext,162.0,,
+4229,Ceramic Fuses,E3630,freetext,162.0,,
+4230,Ceramic Fuses,E3630,freetext,162.0,,
+4232,Ceramic Fuses,E3630,freetext,162.0,,
+4233,Glass Cartridge Fuses,E3590,fuzzy:Name3,81.81818181818181,Fuses > Cartridge Fuses,Name3
+4235,Ceramic Fuses,E3630,freetext,162.0,,
+4236,Ceramic Fuses,E3630,freetext,162.0,,
+4237,Ceramic Fuses,E3630,freetext,162.0,,
+4239,Ceramic Fuses,E3630,freetext,162.0,,
+4240,Ceramic Fuses,E3630,freetext,162.0,,
+4241,Ceramic Fuses,E3630,freetext,162.0,,
+4243,Ceramic Fuses,E3630,freetext,162.0,,
+4244,Ceramic Fuses,E3630,freetext,162.0,,
+4245,Ceramic Fuses,E3630,freetext,162.0,,
+4247,Ceramic Fuses,E3630,freetext,162.0,,
+4250,Ceramic Fuses,E3630,freetext,162.0,,
+4252,Ceramic Fuses,E3630,freetext,162.0,,
+4256,Ceramic Fuses,E3630,freetext,162.0,,
+4257,Ceramic Fuses,E3630,freetext,162.0,,
+4263,Ceramic Fuses,E3630,freetext,162.0,,
+4264,Ceramic Fuses,E3630,freetext,162.0,,
+4265,Ceramic Fuses,E3630,freetext,162.0,,
+4266,Ceramic Fuses,E3630,freetext,162.0,,
+4267,Ceramic Fuses,E3630,freetext,162.0,,
+4270,Ceramic Fuses,E3630,freetext,162.0,,
+4271,Ceramic Fuses,E3630,freetext,162.0,,
+4272,Ceramic Fuses,E3630,freetext,162.0,,
+4273,Ceramic Fuses,E3630,freetext,162.0,,
+4274,Ceramic Fuses,E3630,freetext,162.0,,
+4275,Insulated Tools,E20410,fuzzy:Name3,70.96774193548387,Kits > Insulated,Name3
+4294,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+4295,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+4296,Fuseholders,E3560,fuzzy:Name3,86.95652173913044,Fuse Holders,Name3
+4297,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+4298,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+4299,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+4317,Connector Pins,E4200,fuzzy:Name2,85.71428571428572,Connector Kits,Name2
+4321,Thermocouple Accessories,E21630,fuzzy:Name2,80.0,Tool Accessories,Name2
+4324,Connector Headers,E4990,fuzzy:FullName,87.17948717948718,Connectors Pin Headers   ,FullName
+4330,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+4332,Strain Relief Connectors,E5560,fuzzy:Name3,71.11111111111111,Sealed USB Connectors,Name3
+4333,Test Jacks,E19630,fuzzy:Name3,100.0,Test Jacks,Name3
+4334,Test Points & Jacks,E19600,fuzzy:Name3,70.58823529411764,PCB Test Points,Name3
+4335,Test Connectors,E19620,fuzzy:Name3,88.23529411764706,Test Connector Kits,Name3
+4337,Pin Receptacles,E4970,fuzzy:Name2,86.66666666666667,PCB Receptacles,Name2
+4339,Test Connectors,E19620,fuzzy:Name3,88.23529411764706,Test Connector Kits,Name3
+4341,Emergency Stop Switches,E17460,fuzzy:Name3,70.0,Detector Switches,Name3
+4342,Pushbutton Switches,E17650,fuzzy:Name3,100.0,Pushbutton Switches,Name3
+4349,Panel Mount Indicators,E11020,fuzzy:Name2,85.71428571428572,PCB Mount Indicators,Name2
+4352,Gas Spring Brackets,,,,,
+4353,LED Indicators,E11010,fuzzy:Name3,75.86206896551724,Neon Indicators,Name3
+4356,Analog Panel Meters,E1510,freetext,340.0,,
+4359,Analog Panel Meters,E1510,freetext,340.0,,
+4365,Hand Tools,E22960,freetext,165.0,,
+4366,Hydraulic Pressure Control Valves,,,,,
+4367,Hook-Up Wire,E3110,fuzzy:Name2,91.66666666666666,Hook Up Wire,Name2
+4370,Hand Tools,E22960,freetext,165.0,,
+4371,Hook-Up Wire,E3110,fuzzy:Name2,91.66666666666666,Hook Up Wire,Name2
+4394,Soldering Iron Tips,E21210,fuzzy:Name3,79.16666666666666,Soldering Iron Tips & Nozzles,Name3
+4395,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+4396,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+4403,Vacuum Handling Tools,E20490,freetext,150.0,,
+4404,Calibration Equipment,E19660,freetext,168.0,,
+4405,Desoldering Stations,E21250,fuzzy:Name3,89.47368421052632,Soldering Stations,Name3
+4407,Soldering Equipment,,,,,
+4410,Soldering Stations,E21250,fuzzy:Name3,100.0,Soldering Stations,Name3
+4415,Remote Controls,E14660,fuzzy:Name2,72.72727272727273,Memory Controllers,Name2
+4417,Crimping Tools,E4250,fuzzy:Name3,88.0,Crimp Tools,Name3
+4419,Soldering Tips,E21250,fuzzy:Name3,75.0,Soldering Stations,Name3
+4420,Soldering Iron Tips,E21210,fuzzy:Name3,79.16666666666666,Soldering Iron Tips & Nozzles,Name3
+4431,Line Splitters,E5340,fuzzy:Name3,73.33333333333334,Sensor Splitters,Name3
+4440,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+4441,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+4442,Analog Panel Meters,E1510,freetext,340.0,,
+4445,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+4446,Solenoid Valves,E1850,fuzzy:Name3,100.0,Solenoid Valves,Name3
+4450,Pushbutton Switch Caps,E17650,fuzzy:Name3,82.92682926829268,Pushbutton Switches,Name3
+4469,Mounting Brackets,,,,,
+4474,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+4475,FFC/FPC Connectors,E4850,fuzzy:Name3,81.25,PLC Connectors,Name3
+4485,Magnetic Mounts,E15660,fuzzy:Name3,70.96774193548387,Magnetic Sensors,Name3
+4486,LED Mounting Accessories,E19770,fuzzy:Name3,90.9090909090909,Mounting Accessories,Name3
+4488,PCB Connectors,E4850,fuzzy:Name3,92.85714285714286,PLC Connectors,Name3
+4489,Connector Accessories,E5220,fuzzy:Name3,93.33333333333333,RF Connector Accessories,Name3
+4490,Connector Housings,E5300,fuzzy:Name3,83.72093023255813,Sensor Connector Housings,Name3
+4492,Analog Panel Meters,E1510,freetext,340.0,,
+
+
+freetext 388
+fuzzy 488

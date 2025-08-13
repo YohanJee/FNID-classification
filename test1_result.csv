@@ -1,0 +1,103 @@
+AI_category,Matched_FNID,Matched_Name,Matched_Column,Similarity_Score
+"""ABS Pipe Fittings""",E21980,Cutters > Pipe,Name3,54.54545454545454
+"""Accessories for Circular Connectors""",E4710,EV Charging Connector Accessories,Name3,74.28571428571429
+"""Actuator Components""",E17750,Switch Components > Switch Actuators,Name3,66.66666666666667
+"""Actuator Handles""",E1790,Pneumatic Actuators,Name3,59.45945945945945
+"""Adapter Modules""",E4950,Modular Adapters,Name3,78.78787878787878
+"""Adhesive Tapes""",E21430,Adhesive Transfer Tape,Name3,73.6842105263158
+"""Adjustable Hand Reamers""",E23250,Spanners > Adjustable,Name3,69.56521739130434
+"""Adjustable Reamers""",E23250,Spanners > Adjustable,Name3,73.17073170731707
+"""Air Filters""",E11640,Filters,Name2,70.0
+"""Aluminum Channels""",E20240,Aluminium Oxide Cloth,Name3,60.0
+"""Aluminum Extrusions""",E20240,Aluminium Oxide Cloth,Name3,52.38095238095239
+"""Analog Front End (AFE) ICs""",E13690,Analog Front End ICs,Name3,83.33333333333334
+"""Analog Panel Meters""",E19170,Analogue Multimeters,Name3,63.41463414634146
+"""Analog Switches""",E15320,Analogue Switches,Name3,88.23529411764706
+"""Analog-to-Digital Converters (ADC)""",E13700,Analog-to-Digital Converters - ADC,Name3,80.0
+"""Anchoring Hardware""",E5650,Fan Hardware,Name3,62.5
+"""Anchors & Fixings""",E22440,Hoses & Fittings > Accessories,Name3,48.97959183673469
+"""Audio Interface ICs""",E10060,Interface Cards,Name3,66.66666666666667
+"""Automotive Connectors""",E4030,Automotive Connectors,Name3,95.45454545454545
+"""Automotive Relays""",E17260,Automotive Relays,Name3,94.44444444444444
+"""Auxiliary Contacts""",E2290,Battery Contacts,Name2,66.66666666666667
+"""Backnut Accessories""",E10160,Accessories,Name3,68.75
+"""Backplane Connectors""",E4050,Backplane Connectors,Name2,95.23809523809523
+"""Backshells & Accessories""",E10160,Accessories,Name3,59.45945945945945
+"""Backshells & Adapters""",E4550,D Sub Backshells,Name3,61.53846153846154
+"""Backshells & Backshell Accessories""",E5370,Terminal Blocks & Accessories,Name2,61.53846153846154
+"""Backshells & Connector Accessories""",E4210,Connector Tools & Accessories,Name2,70.76923076923076
+"""Backshells & Endbells""",E4550,D Sub Backshells,Name3,66.66666666666667
+"""Backshells & Strain Reliefs""",E4340,Strain Reliefs,Name3,65.11627906976744
+"""Backshells and Cable Clamps""",E2670,Cable Clamps / Cable Clips,Name3,58.18181818181818
+"""Backshells""",E4210,Backshells,Name3,90.9090909090909
+"""Ball Bearing Fans""",E5600,Fans & Blowers,Name2,54.54545454545454
+"""Ball Bearings""",E12830,Bell Boxes,Name3,56.00000000000001
+"""Ball End Hex Bits""",E4770,Heavy Duty Cable Glands,Name3,47.61904761904761
+"""Ballpoint Hex Drivers""",E10470,Backlight Drivers,Name2,65.0
+"""Barcode Labels""",E2220,Stationary Barcode Scanners,Name2,51.162790697674424
+"""Barrel Bolts""",E12830,Bell Boxes,Name3,58.33333333333333
+"""Battery Protection ICs""",E2290,Battery Contacts,Name2,65.0
+"""Battery State-of-Charge Indicators""",E2280,Battery Chargers,Name2,53.84615384615385
+"""Bayonet Connectors""",E4050,Backplane Connectors,Name2,75.0
+"""Bench Mount Connectors""",E4940,Modular Connectors,Name2,66.66666666666667
+"""Bipolar Junction Transistors (BJTs)""",E13350,Bipolar Transistors > Bipolar RF Transistors,Name3,61.728395061728406
+"""Blade Fuses""",E18230,Battery Testers,Name3,50.0
+"""Blank Inserts""",E22230,Flaring / Insertion Tools,Name3,55.00000000000001
+"""Board Connectors""",E5360,Stacking Board Connectors,Name2,74.4186046511628
+"""Board Edge Connectors""",E4060,Card Edge Connectors,Name2,88.37209302325581
+"""Board Edge, Mezzanine Connectors""",E4900,Mezzanine / Array Connectors,Name2,70.96774193548387
+"""Board Edge/Mezzanine Connectors""",E4900,Mezzanine / Array Connectors,Name2,72.1311475409836
+"""Board Level Connectors""",E4060,Card Edge Connectors,Name2,72.72727272727273
+"""Board Mount Connectors""",E5360,Stacking Board Connectors,Name2,73.46938775510203
+"""Board Mount Hardware""",E5650,Fan Hardware,Name3,58.82352941176471
+"""Board Supports & Spacers""",E21260,Stands & Supports,Name2,65.11627906976744
+"""Board to Board & Mezzanine Connectors""",E4900,Mezzanine / Array Connectors,Name2,68.65671641791045
+"""Board-Level Connectors""",E5360,Stacking Board Connectors,Name2,65.3061224489796
+"""Board-Level Shielding""",E11620,Shielding Gaskets & Material,Name3,54.90196078431373
+"""Board-to-Board & Jumper Wire Connectors""",E4860,Connectors Inter Series Adapters   ,FullName,54.794520547945204
+"""Board-to-Board & Mezzanine Connectors""",E4900,Mezzanine / Array Connectors,Name2,68.65671641791045
+"""Board-to-Board Adapters""",E1220,Motor Starters,Name3,51.28205128205128
+"""Board-to-Board and Mezzanine Connectors""",E4900,Mezzanine / Array Connectors,Name2,66.66666666666667
+"""Board-to-Board Connector Assemblies""",E4870,Magnetic Connectors & Cable Assemblies,Name2,56.00000000000001
+"""Board-to-Board Connector""",E5360,Stacking Board Connectors,Name2,58.82352941176471
+"""Board-to-Board Connectors""",E5360,Stacking Board Connectors,Name2,61.53846153846154
+"""Board-to-Board Jumpers""",E16290,Add-on Boards / Modules,Name2,51.06382978723405
+"""Bolts & Fasteners""",E21910,Cutters > Bolt,Name3,54.54545454545454
+"""Box Headers""",E18260,Decade Boxes,Name3,64.0
+"""Braided Sleeves""",E20940,Solderless Breadboards,Name3,56.41025641025641
+"""Braked Wheels""",E20300,Flap Wheels,Name3,61.53846153846154
+"""Brass Bushings""",E21690,Brushes > Brass,Name3,70.96774193548387
+"""Brass Fittings""",E20910,Prototyping Boards,Name3,52.94117647058824
+"""Brushes for Variable Transformers""",E24490,Transformers Variable Transformers   ,FullName,75.36231884057972
+"""BT Modules""",E13250,IGBT Modules,Name3,83.33333333333334
+"""Bulb Guards""",E5710,Finger Guards,Name3,53.84615384615385
+"""Bus Switch ICs""",E14330,Bus Switches,Name3,71.42857142857143
+"""Bushings""",E21750,Burnishing Tools,Name3,61.53846153846154
+"""Button Accessories""",E10160,Accessories,Name3,70.96774193548387
+"""Buzzer""",E20730,Ruler,Name3,46.15384615384615
+"""Cable & Wire Protection Accessories""",E16710,Static Protection Accessories,Name3,72.72727272727273
+"""Cable Assemblies""",E3120,Miscellaneous Cable,Name2,59.45945945945945
+"""Cable Clamps""",E2660,Cable Clamp Kits,Name3,80.0
+"""Cable Glands""",E2711,cable_glands,Name5,69.23076923076923
+"""Cable Outlets""",E18490,Cable Detectors,Name3,66.66666666666667
+"""Cam Lever Adaptors""",E22980,Screwdrivers > Adaptors,Name3,65.11627906976744
+"""Card Edge & Mezzanine Connectors""",E4060,Card Edge Connectors,Name2,74.07407407407408
+"""Card Edge Connectors""",E4060,Card Edge Connectors,Name2,95.23809523809523
+"""Card Guides & Retainers""",E13010,Diodes & Rectifiers,Name2,63.63636363636363
+"""Castor Wheels""",E20300,Flap Wheels,Name3,61.53846153846154
+"""Check Valves""",E1820,Pneumatic Valves,Name3,60.0
+"""Chemical Cleaners""",E3340,Chemicals & Adhesives Cleaners & Degreasers   ,FullName,54.83870967741935
+"""Chisel Bits""",E21780,Chisels > Sets,Name3,66.66666666666667
+"""Circlip Pliers""",E22740,Pliers > Circlip Pliers,Name3,71.7948717948718
+"""Circuit Breakers""",E3450,Circuit Protection,Name1,55.55555555555556
+"""Circular Connector Accessories""",E5220,RF Connector Accessories,Name3,75.0
+"""Circular Connector Backshells""",E4070,Circular Connectors & Components,Name2,66.66666666666667
+"""Circular Connector Components""",E4070,Circular Connectors & Components,Name2,92.06349206349206
+"""Circular Connector Kits""",E4120,Circular Connector Inserts,Name3,82.35294117647058
+"""Circular Connectors""",E4120,Circular Connector Inserts,Name3,80.85106382978724
+"""Circular MIL Spec Connectors""",E4140,Circular MIL Spec Connectors,Name3,96.55172413793103
+"""Clamp Assemblies""",E19180,Clamp Meters,Name3,60.0
+"""Clamp Screws""",E4280,Jack Screws,Name3,64.0
+"""Clamping Handles""",E20450,Cleaning Tools,Name3,56.25
+
+>70

@@ -1,0 +1,103 @@
+AI_category,Matched_FNID,Matched_Name,Rank
+"""ABS Pipe Fittings""",E1610,Automation & Process Control Pneumatics Air Fittings > Pneumatic Fittings  ,85
+"""Accessories for Circular Connectors""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,208
+"""Actuator Components""",E17750,Switches & Relays Switches Switch Components > Switch Actuators  ,154
+"""Actuator Handles""",E1020,Automation & Process Control Motors & Motor Controls Electric Motors > DC Linear & Rotary Actuators  ,91
+"""Adapter Modules""",E24520,Wireless Modules & Adaptors Communications & Networking Modules Bluetooth Modules & Adaptors  ,230
+"""Adhesive Tapes""",E21430,Tools & Production Supplies Tape Adhesive Transfer Tape  ,201
+"""Adjustable Hand Reamers""",E22900,Tools & Production Supplies Tools - Hand & Workholding Reamers > Hand Reamers  ,195
+"""Adjustable Reamers""",E22900,Tools & Production Supplies Tools - Hand & Workholding Reamers > Hand Reamers  ,170
+"""Air Filters""",E1690,Automation & Process Control Pneumatics Compressed Air Preparation > Filters  ,154
+"""Aluminum Channels""",E11160,Passive Components Capacitors Aluminium Electrolytic Capacitors > Hybrid Polymer Aluminium Electrolytic Capacitors  ,117
+"""Aluminum Extrusions""",E11160,Passive Components Capacitors Aluminium Electrolytic Capacitors > Hybrid Polymer Aluminium Electrolytic Capacitors  ,117
+"""Analog Front End (AFE) ICs""",E13690,Semiconductors - ICs Data & Signal Conversion Analog Front End ICs  ,167
+"""Analog Panel Meters""",E1510,Automation & Process Control Panel Displays & Instrumentation Panel Instrumentation > Analogue Panel Meters  ,340
+"""Analog Switches""",E15320,"Semiconductors - ICs Switches, Multiplexers & Demultiplexers Analogue Switches  ",316
+"""Analog-to-Digital Converters (ADC)""",E13700,Semiconductors - ICs Data & Signal Conversion Analog-to-Digital Converters - ADC  ,315
+"""Anchoring Hardware""",E10110,"Office, Computer & Networking Products Networking Products Hardware  ",79
+"""Anchors & Fixings""",E2680,"Cable, Wire & Cable Assemblies Cable Management Cable Glands, Locknuts & Fixing Tools > Cable Gland Fixing Tools  ",119
+"""Audio Interface ICs""",E330,Audio Visual Pro Audio Converters & Interfaces  ,158
+"""Automotive Connectors""",E4000,Connectors Automotive Connectors & Components Automotive Connector Accessories  ,461
+"""Automotive Relays""",E17260,Switches & Relays Relays Automotive Relays  ,338
+"""Auxiliary Contacts""",E17820,Switches & Relays Switches Switch Components > Switch Contact Blocks  ,70
+"""Backnut Accessories""",E19670,Test & Measurement Test Equipment Accessories Laboratory Equipment & Accessories > Accessories  ,56
+"""Backplane Connectors""",E4050,Connectors Backplane Connectors   ,307
+"""Backshells & Accessories""",E4210,Connectors Connector Tools & Accessories Backshells  ,153
+"""Backshells & Adapters""",E3830,Connectors Audio & Video Connectors & Adapters Audio & Video Adapters > Audio Adapters  ,109
+"""Backshells & Backshell Accessories""",E4210,Connectors Connector Tools & Accessories Backshells  ,191
+"""Backshells & Connector Accessories""",E4210,Connectors Connector Tools & Accessories Backshells  ,186
+"""Backshells & Endbells""",E4210,Connectors Connector Tools & Accessories Backshells  ,84
+"""Backshells & Strain Reliefs""",E4080,Connectors Circular Connectors & Components Circular Connector Clamps / Strain Reliefs  ,135
+"""Backshells and Cable Clamps""",E2670,"Cable, Wire & Cable Assemblies Cable Management Cable Clamps / Cable Clips  ",109
+"""Backshells""",E4210,Connectors Connector Tools & Accessories Backshells  ,289
+"""Ball Bearing Fans""",E22280,Tools & Production Supplies Tools - Hand & Workholding Hammers > Ball Pein Hammers  ,85
+"""Ball Bearings""",E22280,Tools & Production Supplies Tools - Hand & Workholding Hammers > Ball Pein Hammers  ,101
+"""Ball End Hex Bits""",E22390,Tools & Production Supplies Tools - Hand & Workholding Hex Bits & Drivers > Hex Bits  ,144
+"""Ballpoint Hex Drivers""",E22400,Tools & Production Supplies Tools - Hand & Workholding Hex Bits & Drivers > Hex Driver Bits  ,169
+"""Barcode Labels""",E17090,"Static Control, Site Safety & Clean Room Products Site Safety Labels & Stencils > Blank Labels  ",121
+"""Barrel Bolts""",E21910,Tools & Production Supplies Tools - Hand & Workholding Cutters > Bolt  ,94
+"""Battery Protection ICs""",E14770,Semiconductors - ICs Power Management ICs - PMIC Battery Management > Battery Authentication ICs  ,182
+"""Battery State-of-Charge Indicators""",E17390,Switches & Relays Relays Solid State Relays & Contactors > MOSFET Solid State Relays  ,102
+"""Bayonet Connectors""",E3910,Connectors Audio & Video Connectors & Adapters Audio & Video Connectors > DIN Connectors  ,70
+"""Bench Mount Connectors""",E17980,Test & Measurement Bench Power Supplies & Loads Bench Top Power Supplies  ,125
+"""Bipolar Junction Transistors (BJTs)""",E13370,Semiconductors - Discretes Transistors Bipolar Transistors > Single Bipolar Junction Transistors - BJT  ,222
+"""Blade Fuses""",E3630,Circuit Protection Fuses & Fuse Accessories Fuses > Miscellaneous SMD Fuses & SMD Fuses with Clips / Holders  ,161
+"""Blank Inserts""",E150,Audio Visual Home Audio Visual Blank Media - Miscellaneous  ,98
+"""Board Connectors""",E4640,Connectors DIN 41612 Board Connectors   ,313
+"""Board Edge Connectors""",E4060,Connectors Card Edge Connectors   ,154
+"""Board Edge, Mezzanine Connectors""",E4060,Connectors Card Edge Connectors   ,111
+"""Board Edge/Mezzanine Connectors""",E4060,Connectors Card Edge Connectors   ,111
+"""Board Level Connectors""",E15550,Sensors & Transducers Sensors Level Sensors > Level Switches  ,134
+"""Board Mount Connectors""",E11020,Optoelectronics & Displays PCB Mount Indicators Multicolour LED Circuit Board Indicators  ,132
+"""Board Mount Hardware""",E11020,Optoelectronics & Displays PCB Mount Indicators Multicolour LED Circuit Board Indicators  ,107
+"""Board Supports & Spacers""",E10760,Optoelectronics & Displays LED Products LED Spacers  ,95
+"""Board to Board & Mezzanine Connectors""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",166
+"""Board-Level Connectors""",E15550,Sensors & Transducers Sensors Level Sensors > Level Switches  ,134
+"""Board-Level Shielding""",E15550,Sensors & Transducers Sensors Level Sensors > Level Switches  ,100
+"""Board-to-Board & Jumper Wire Connectors""",E16350,"Single Board Computers, Maker & Education Add-on Boards / Modules Other Add-on Boards/Modules  ",158
+"""Board-to-Board & Mezzanine Connectors""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",166
+"""Board-to-Board Adapters""",E16350,"Single Board Computers, Maker & Education Add-on Boards / Modules Other Add-on Boards/Modules  ",230
+"""Board-to-Board and Mezzanine Connectors""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",126
+"""Board-to-Board Connector Assemblies""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",212
+"""Board-to-Board Connector""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",250
+"""Board-to-Board Connectors""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",250
+"""Board-to-Board Jumpers""",E16370,"Single Board Computers, Maker & Education Add-on Boards / Modules Relay Boards  ",196
+"""Bolts & Fasteners""",E2770,"Cable, Wire & Cable Assemblies Cable Management Cable Hook and Loop Fasteners  ",108
+"""Box Headers""",E4990,Connectors Pin Headers   ,99
+"""Braided Sleeves""",E3000,"Cable, Wire & Cable Assemblies Cable Management Sleeving & Tubing > Sleeving  ",121
+"""Braked Wheels""",E1070,Automation & Process Control Motors & Motor Controls Encoders & Accessories > Encoder Code Wheels  ,81
+"""Brass Bushings""",E21690,Tools & Production Supplies Tools - Hand & Workholding Brushes > Brass  ,101
+"""Brass Fittings""",E21690,Tools & Production Supplies Tools - Hand & Workholding Brushes > Brass  ,116
+"""Brushes for Variable Transformers""",E24490,Transformers Variable Transformers   ,159
+"""BT Modules""",E18060,"Test & Measurement Chassis, Modules & Controllers Modules > Switch Modules  ",87
+"""Bulb Guards""",E17830,Switches & Relays Switches Switch Components > Switch Finger Guards  ,87
+"""Bus Switch ICs""",E14330,Semiconductors - ICs Logic Bus Switches  ,172
+"""Bushings""",E2920,"Cable, Wire & Cable Assemblies Cable Management Conduit Fittings > Conduit Bushings  ",289
+"""Button Accessories""",E17950,Switches & Relays Switches Touch Buttons  ,139
+"""Buzzer""",E320,Audio Visual Pro Audio Buzzers & Sounders  ,289
+"""Cable & Wire Protection Accessories""",E2760,"Cable, Wire & Cable Assemblies Cable Management Cable Harness Components > Wiring Harness Accessories  ",204
+"""Cable Assemblies""",E2390,"Cable, Wire & Cable Assemblies Cable Assemblies Battery Cable Assemblies  ",564
+"""Cable Clamps""",E2670,"Cable, Wire & Cable Assemblies Cable Management Cable Clamps / Cable Clips  ",363
+"""Cable Glands""",E2680,"Cable, Wire & Cable Assemblies Cable Management Cable Glands, Locknuts & Fixing Tools > Cable Gland Fixing Tools  ",489
+"""Cable Outlets""",E2610,"Cable, Wire & Cable Assemblies Cable Management Cable & Wire Markers > Cable & Wire Marker Kits  ",120
+"""Cam Lever Adaptors""",E22610,Tools & Production Supplies Tools - Hand & Workholding Lever Presses > Lever Presses  ,137
+"""Card Edge & Mezzanine Connectors""",E4060,Connectors Card Edge Connectors   ,154
+"""Card Edge Connectors""",E4060,Connectors Card Edge Connectors   ,301
+"""Card Guides & Retainers""",E10060,"Office, Computer & Networking Products Networking - Wireless Products Interface Cards  ",54
+"""Castor Wheels""",E1070,Automation & Process Control Motors & Motor Controls Encoders & Accessories > Encoder Code Wheels  ,81
+"""Check Valves""",E1820,Automation & Process Control Pneumatics Pneumatic Valves  ,81
+"""Chemical Cleaners""",E3340,Chemicals & Adhesives Cleaners & Degreasers   ,171
+"""Chisel Bits""",E22380,Tools & Production Supplies Tools - Hand & Workholding Hex Bits & Drivers > Bit Holders & Adaptor  ,111
+"""Circlip Pliers""",E22730,Tools & Production Supplies Tools - Hand & Workholding Pliers > Circlip Plier Sets  ,333
+"""Circuit Breakers""",E3450,Circuit Protection Circuit Breakers Circuit Breaker Accessories  ,473
+"""Circular Connector Accessories""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,208
+"""Circular Connector Backshells""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,161
+"""Circular Connector Components""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,368
+"""Circular Connector Kits""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,188
+"""Circular Connectors""",E4070,Connectors Circular Connectors & Components Circular Connector Cable Seals  ,462
+"""Circular MIL Spec Connectors""",E4140,Connectors Circular Connectors & Components Circular MIL Spec Connectors  ,337
+"""Clamp Assemblies""",E2660,"Cable, Wire & Cable Assemblies Cable Management Cable Clamp Kits  ",147
+"""Clamp Screws""",E19180,Test & Measurement Multimeters & Clamp Meters Clamp Meters  ,115
+"""Clamping Handles""",E19180,Test & Measurement Multimeters & Clamp Meters Clamp Meters  ,115
+
+>150
